@@ -19,7 +19,9 @@ Then decide the subject, composition, palette and type. Fill [the cover brief](.
 
 ## 2. Choose how to make it
 
-### a. Render from the project's own code (default when it has a visual core)
+Default to (b). Use (a) when the product draws something distinctive and the user wants a Full cover; it is the most accurate but takes the most time, so say so before you start. Use (c) only for what neither can draw.
+
+### a. Render from the project's own code (distinctive visual core; costs more)
 
 If the product draws something (3D, maps, charts, generated images, a distinctive UI), draw the cover **with the product's own code**: import its modules, build a staged scene with real objects, and compose the result in an editorial layout with type, annotations and callouts.
 
@@ -35,7 +37,7 @@ When the product's code needs a bundler (Vite, webpack), put the cover page insi
 
 Real exports from the app are good material too (a PNG the user exported from their own design). If an export has a white background baked in, make the white transparent before reprinting it on a coloured base.
 
-### b. Compose real material in HTML (default otherwise)
+### b. Compose real material in HTML (the default)
 
 For CLIs, libraries, skills, and apps without a strong visual core, compose real material (screenshots, terminal output, code lines, real data) in [the cover template](../templates/cover.html): a 1920×1080 HTML page with absolutely positioned blocks, SVG callouts computed from element positions, and a grain overlay. Capture it:
 
@@ -70,6 +72,7 @@ When the user replies:
 - Record what they liked and what they rejected separately for style and for subject.
 - "I like this style" is not approval of the image. Only an explicit "this one" selects it.
 - One project at a time. Do not prepare candidates for other repositories in the same round.
+- After three rounds without approval, stop. Write down separately what was rejected about the subject and about the style, restate the brief in one sentence, and ask whether to continue or ship with a screenshot in the cover's place for now.
 
 ## 4. Composition rules that have worked
 
@@ -77,8 +80,8 @@ When the user replies:
 - One clear subject, large enough to read on a phone in the README.
 - Callouts that connect an element to its meaning make an abstract product concrete: element → line → photo, note or code.
 - A short headline is fine; the title must not overpower the subject. Real type only.
-- Editorial, mature, Pinterest/Instagram-like rather than cute: real materials, film grain, handwritten notes, generous space.
-- Each of the owner's projects gets its own metaphor, composition and palette; do not reuse one template look.
+- A visual language that fits the product and the user's preferences file (for example editorial grain and handwritten notes for one owner). Without preferences, keep it plain: real material, generous space, real type.
+- Each project gets its own metaphor, composition and palette; do not reuse one template look across a person's repositories.
 - When a callout line crosses text or a card touches the frame edge, fix it. These read as sloppy at once.
 
 ## 5. Screenshots of the real app

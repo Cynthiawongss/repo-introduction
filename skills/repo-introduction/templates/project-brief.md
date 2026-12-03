@@ -1,25 +1,33 @@
-# 项目事实表（内部工作稿）
+# Project brief (working notes, not public)
 
-项目名称／保留名称：
-当前资料位置与版本：
-类型：应用 / 库 / CLI / Skill / 研究 / 其他
-本次任务范围：内容 / 配图 / 仓库整理 / 发布
-发布授权与目标（如已明确）：
+Project name / names to keep:
+Where the material is, and which version or commit:
+Type: app / website / library / CLI / skill / research / monorepo / other
+Mode: write / update / review / release notes
+Depth: text / standard / full
+Languages: one (which) / pair (which)
+Publishing authorised (what exactly), if any:
 
-| 项目 | 已确认事实 | 来源文件／位置 | 待确认内容 |
+| Item | Confirmed fact | Source (file / place) | Still to confirm |
 |---|---|---|---|
-| 目标用户与触发场景 | | | |
-| 当前困境 | | | |
-| 输入 | | | |
-| 实际能力 | | | |
-| 可交付输出 | | | |
-| 最小使用流程 | | | |
-| 依赖与条件 | | | |
-| 案例与数据性质 | | | |
-| 已测试／未测试 | | | |
-| 不适用范围 | | | |
-| 许可证与第三方素材 | | | |
+| Target user and situation | | | |
+| Their problem today | | | |
+| Input | | | |
+| What it actually does | | | |
+| Output the user gets | | | |
+| Shortest way to start | | | |
+| Dependencies and conditions | | | |
+| Examples and data (real / sample / fictional) | | | |
+| Tested / untested | | | |
+| Out of scope | | | |
+| Licence and third-party material | | | |
 
-一句话价值：
-与相近项目的必要区别：
-术语表（中文／英文／代码标识）：
+## Design ideas
+
+| Idea (one sentence) | Source (file:line, or the user's words) | Confirmed? |
+|---|---|---|
+| | | |
+
+One-line value:
+What sets it apart from similar projects:
+Glossary (each language / code identifier):

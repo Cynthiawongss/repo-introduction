@@ -13,7 +13,7 @@ cp -R repo-introduction/skills/repo-introduction ~/.claude/skills/
 
 For one project only, copy it into that project's `.claude/skills/` instead. Start a new session; the skill appears in the skill list and is used when you ask for a README or project introduction, or when you type `/repo-introduction`.
 
-To update, pull the repository and copy the folder again. To keep a local edit (for example your own preferences file), keep it outside the folder or re-apply it after copying.
+To update, pull the repository and copy the folder again. Your own preferences live in `preferences/local.md` inside the skill folder (template in `preferences/README.md`); back it up before copying over the folder, or copy with `rsync -a --exclude preferences/local.md` instead of `cp -R`.
 
 ## Claude apps (claude.ai, desktop)
 
