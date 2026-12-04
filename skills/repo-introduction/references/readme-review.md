@@ -32,11 +32,16 @@ Read only the first screen (title, one-liner, cover). Can you say what the produ
 | Do the visuals help? | the cover explains the idea; screenshots prove it | decorative images, or a concept image presented as the product |
 | Is anything there that should not be? | none | chat history, assistant credits, model names, local paths |
 
-## Report the verdict
+## Report the verdict, then wait
+
+A review is a report. Do not edit until the user agrees, unless the request already said to fix it.
 
 - **What works**: specific, with the reason (so it survives the next rewrite).
-- **What you changed**: each change and why, e.g. "replaced the unapproved cover with the selected one; dropped the home screenshot because it was captured while the island was still growing".
+- **What is wrong**: each problem with its evidence (file and line, the image, the command output), ordered by how much it hurts a first-time visitor.
+- **What to change**: one proposed change per problem, e.g. "replace the unapproved cover with the selected one; drop the home screenshot because it was captured while the island was still growing".
 - **What you verified**: e.g. "button labels and the counts 24 and 19 checked against main.js, zh.js and catalog.js".
 - **What is still open**: anything you could not check.
+
+After the user agrees (or if they asked for fixes up front), make the changes and report each one.
 
 Don't rewrite a good draft into your own style. Keep what is correct, fix what is wrong, and say which is which.

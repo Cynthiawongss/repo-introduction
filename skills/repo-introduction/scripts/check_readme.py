@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Check a bilingual README pair before publishing. Standard library only.
+"""Check a README, or a README language pair, before publishing. Standard library only.
 
     python3 check_readme.py [REPO_DIR] [--pair README.md README.zh-CN.md] [--source app/ --source src/]
+    python3 check_readme.py [REPO_DIR] --single [--readme README.md] [--source app/]
 
 Reports:
-  FAIL  broken relative links or images, local absolute paths, unfilled {{placeholders}}, missing language switch
-  WARN  numbers, images, commands or code that differ between the two languages; images without alt text,
+  FAIL  broken relative links or images, local absolute paths, unfilled {{placeholders}}, missing language switch (pair)
+  WARN  numbers, images, commands or code that differ between the two languages (pair); images without alt text,
         large or oddly sized images; quoted UI labels / identifiers not found in the source folders
 Exit code 1 if any FAIL. WARN lines are things to look at, not proof of a problem.
 """
@@ -95,11 +96,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('repo', nargs='?', default='.')
     ap.add_argument('--pair', nargs=2, default=['README.md', 'README.zh-CN.md'])
+    ap.add_argument('--single', action='store_true', help='check one README only (no language pair)')
+    ap.add_argument('--readme', default='README.md', help='the README to check with --single')
     ap.add_argument('--source', action='append', default=[], help='folder to search for quoted UI labels and identifiers')
     a = ap.parse_args()
     repo = os.path.abspath(a.repo)
-    en_name, zh_name = a.pair
-    en, zh = check_file(repo, en_name), check_file(repo, zh_name)
+    if a.single:
+        en_name, zh_name = a.readme, None
+        en, zh = check_file(repo, en_name), None
+    else:
+        en_name, zh_name = a.pair
+        en, zh = check_file(repo, en_name), check_file(repo, zh_name)
     if en and zh:
         if zh_name not in en['md']: say('FAIL', f'{en_name} has no link to {zh_name}')
         if en_name not in zh['md']: say('FAIL', f'{zh_name} has no link to {en_name}')

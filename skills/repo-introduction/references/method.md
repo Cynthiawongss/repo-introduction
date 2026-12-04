@@ -35,9 +35,9 @@ Public examples are fictional and say so. Don't carry the user's real data, peop
 
 ## 4. Two languages, one set of facts
 
-This owner's default: `README.md` in English, `README.zh-CN.md` in Chinese, each with a switch link at the top.
+Only when two languages were chosen (by the user or their preferences file). The primary language goes in `README.md`, the second in `README.<lang>.md` (for example `README.zh-CN.md`), each with a switch link at the top. With one language, skip this section and run `check_readme.py --single`.
 
-Process: settle facts and terms → write English → write natural Chinese → compare line by line. If the Chinese exists first, use it as the fact base.
+Process: settle facts and terms → write the primary language → write the second naturally → compare line by line. If one language exists first, use it as the fact base.
 
 | Compare | Must match |
 |---|---|
@@ -47,7 +47,7 @@ Process: settle facts and terms → write English → write natural Chinese → 
 | Usage | commands, folders, dependencies, versions, external services |
 | Limits | untested items, unguaranteed effects, permissions |
 
-English should read like a natural product page; Chinese should not be a word-for-word translation. Code identifiers, file paths and quoted UI labels stay identical (quote the Chinese UI label in the Chinese README when the app has one). `check_readme.py` compares numbers, images and code blocks across the pair.
+Each version should read like a natural product page, not a word-for-word translation. Code identifiers, file paths and quoted UI labels stay identical (quote the localised UI label in that language's README when the app has one). `check_readme.py` compares numbers, images and code blocks across the pair.
 
 ## 5. Make the repository usable
 
@@ -61,6 +61,19 @@ English should read like a natural product page; Chinese should not be a word-fo
 GitHub About is the short positioning, the README is the full entry, a Release is a version with downloads. Keep them consistent. Keep the source link and the live demo link distinct.
 
 Licence follows what the project already has or what the user chooses; never default to MIT because an earlier repository used it. Paid features, logins and API keys go before the user starts.
+
+### When the project is not a web app
+
+| Situation | What changes |
+|---|---|
+| CLI | Real output from a real run in code blocks instead of screenshots; image only when colour or layout matters. Cover: compose real terminal output in `cover.html` |
+| Library / SDK | The smallest runnable snippet and its real output are the example; no screenshots; a cover is rarely worth it (Text depth) |
+| Monorepo | One root README that routes to packages; each package that is used on its own gets its own short README. Do not repeat package details at the root |
+| Cannot run here (missing keys, hardware, paid services) | Write from code and docs; mark every step and example you did not run as not run; no fabricated screenshots |
+| Private repository | Same method; no publishing checks that need public URLs; still keep secrets and internal links off the page |
+| Research / data | Method, sources, environment and how to reproduce; a figure from the real results instead of a cover |
+
+Do not use this skill for API reference docs generated from code, documentation sites or marketing landing pages; say so and suggest the right tool.
 
 ## 6. Judge done by evidence
 
