@@ -82,7 +82,7 @@ The skill is neutral by default: one README in your language, no house style. To
 - The scripts need **Node 22+** and a local **Chrome, Chromium, Edge or Brave** (`shoot.mjs`), and **Python 3** (`check_readme.py`). No packages to install.
 - Fonts in the cover template load from Google Fonts, so rendering needs internet access.
 - `check_readme.py` finds mechanical problems only. It cannot judge whether the writing is good or the cover fits.
-- Evidence so far: ringcay (done before the skill existed) and this repository. No fresh session has yet run the skill from start to publish on a new project, and no CLI or library project has been tried. `shoot.mjs` was tested with Chrome on macOS only. See [validation](validation/README.md).
+- Evidence so far: ringcay (done before the skill existed), this repository, and a fresh-session Write/Standard run on [squish](https://github.com/Cynthiawongss/squish) (including `shoot.mjs`, `check_readme.py`, the Stranger Test, and GitHub Pages publishing). Update, Review and Release notes modes, as well as CLI or library projects, remain to be tested in fresh sessions. `shoot.mjs` was tested with Chrome on macOS only. See [validation](validation/README.md).
 - `shoot.mjs` captures browsers only; CLI projects use real output in code blocks.
 - AI image generation is optional and never used without asking first; the skill does not bundle any image model.
 

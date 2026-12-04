@@ -82,7 +82,7 @@ cp -R repo-introduction/skills/repo-introduction ~/.claude/skills/
 - 脚本需要 **Node 22+** 和本机的 **Chrome、Chromium、Edge 或 Brave**（`shoot.mjs`），以及 **Python 3**（`check_readme.py`）。不用装任何依赖包。
 - 封面模板的字体从 Google Fonts 加载，所以渲染时需要联网。
 - `check_readme.py` 只能找机械性问题，判断不了文案好不好、封面贴不贴题。
-- 目前的证据：ringcay（发生在 skill 写成之前）和本仓库。还没有用新会话在一个新项目上从头跑到发布，也还没在 CLI 或库类项目上试过。`shoot.mjs` 只在 macOS 的 Chrome 上测试过。详见 [validation](validation/README.md)。
+- 目前的证据：ringcay（发生在 skill 写成之前）、本仓库，以及一次完整的新会话 Write / Standard 实跑（[squish](https://github.com/Cynthiawongss/squish)，覆盖 `shoot.mjs` 截图、`check_readme.py` 校验、陌生人测试与 GitHub Pages 上线核对）。更新、审稿、发布说明三种模式以及 CLI／库类项目还有待新会话实测。`shoot.mjs` 只在 macOS 的 Chrome 上测试过。详见 [validation](validation/README.md)。
 - `shoot.mjs` 只能截浏览器页面；CLI 项目用代码块里的真实输出。
 - AI 生图是可选项，用之前一定先问；本 skill 不附带任何生图模型。
 
